@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>G Major in Youtube</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>G Major in Youtube</h1>
+      <label class="row">
+        <span>Enable effect</span>
+        <input id="enabled" type="checkbox" checked />
+      </label>
+
+      <label class="stack">
+        <span>Wet Mix</span>
+        <input id="wetMix" type="range" min="0" max="1" step="0.01" value="0.8" />
+      </label>
+
+      <label class="stack">
+        <span>Master Gain</span>
+        <input id="masterGain" type="range" min="0" max="2" step="0.01" value="1" />
+      </label>
+
+      <section>
+        <h2>6 Layers</h2>
+        <div id="layers"></div>
+      </section>
+
+      <button id="reattach">Reattach Audio Graph</button>
+      <p id="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
